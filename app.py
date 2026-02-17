@@ -6,8 +6,8 @@ import os
 app = Flask(__name__)
 
 # Twilio credentials (use environment variables in production)
-account_sid = os.environ.get("AC1e008939e0c6b08f36882131975016b0")
-auth_token = os.environ.get("3c255e4eed0bb7bb462489875e50774b")
+account_sid = os.environ.get("TWILIO_SID")
+auth_token = os.environ.get("TWILIO_TOKEN")
 
 client = Client(account_sid, auth_token)
 
@@ -56,3 +56,4 @@ Approved by Warden.
 if __name__ == "__main__":
     port = int(os.environ.get("PORT", 10000))
     app.run(host="0.0.0.0", port=port)
+
